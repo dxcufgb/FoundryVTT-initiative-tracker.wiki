@@ -1,6 +1,6 @@
 # For the GM
 
-The GM sees everything players see, plus the hidden combatants (faded), everyone's health, and a few buttons and tools. The buttons follow the **Show buttons** setting.
+The GM sees everything players see, plus the hidden combatants (faded), everyone from the first turn, everyone's health, initiative numbers, the counter of hostiles left, and a few buttons and tools. The buttons follow the **Show buttons** setting.
 
 ## Buttons
 
@@ -8,6 +8,10 @@ The GM sees everything players see, plus the hidden combatants (faded), everyone
 - **Previous / next turn**, and **Begin combat** before the combat has started.
 - **End turn**, on the turn of any combatant you own.
 - **The list icon:** opens Foundry's full combat tracker.
+
+## Hostiles left
+
+The red pill with a skull and a number, under the round: how many hostiles are still standing (not defeated, not unconscious or dead, and not at 0 on their first bar). GM only: players never see it. Switch it with **Show hostiles left**.
 
 ## Go to Turn
 
@@ -32,4 +36,6 @@ World setting **Health players can see:** only their own (default), their own an
 
 ## Hidden combatants
 
-Players never see hidden combatants, nor tokens you hid on the map (unless they own them) — not in the tracker, not in the turn-order numbers on tokens, and not in the hostile counter.
+Players never see combatants you hide in Foundry's combat tracker (the eye icon), unless they own them — not in the tracker and not in the turn-order numbers on tokens. A token you only hid on the map still shows for players, faded.
+
+In the first round players see only their own and allied combatants (player-owned or Friendly) from the start; hostile and neutral ones appear, with their turn-order number on the map, when their turn comes up, so the order isn't given away before then. See [For Players](For-Players#who-you-see).
