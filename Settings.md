@@ -22,9 +22,10 @@
 | Background / Background opacity | Dark, light or none, and how solid. |
 | Highlight colour | Marks whose turn it is, in the tracker and on the token numbers. |
 | Ring colour | Disposition, the player's colour, or none. Fallen combatants always get a grey ring. |
-| Show the round / Show hostiles left / Show initiative numbers / Show health bars | Switch each on or off. |
+| Show the round / Show health bars | Switch each on or off. |
+| Show hostiles left / Show initiative numbers | GM only: players never see them, nor these settings. |
 | Show buttons | All buttons, End turn included. |
-| Turn order on tokens / Size of the numbers on tokens | The numbers on the map tokens. |
+| Turn order on tokens / Size of the numbers on tokens | The numbers on the map tokens. In the first round players only see their allies' numbers; hostile and neutral combatants get theirs when their turn comes up. |
 | Flames when a combatant dies | The short burst of flames in the tracker. |
 
 ## World (GM)
