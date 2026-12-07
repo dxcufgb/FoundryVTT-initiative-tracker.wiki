@@ -21,7 +21,7 @@ The red pill with a skull and a number, under the round: how many hostiles are s
 
 World setting **Skip dead combatants' turns** (on by default). When the turn moves on to a dead combatant, it moves straight past it — and past any more dead ones after it. Each step is an ordinary next turn, so turn-based effects and other modules see every turn pass.
 
-- **Dead** means: marked defeated, the Dead status, or an NPC at 0 on its first bar.
+- **Dead** means: marked defeated, the Dead status, or an NPC at 0 on its first bar. Unconscious alone is not dead: an NPC knocked out (or asleep) with HP left keeps its turn.
 - **Player characters at 0 are never skipped** — they make death saves.
 - **Stepping back** onto a dead combatant, or using **Go to Turn** on one, keeps its turn.
 - If everyone left is dead, it stops instead of looping.
