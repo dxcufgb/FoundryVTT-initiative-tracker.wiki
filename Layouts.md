@@ -24,6 +24,8 @@ Whose turn it is in the centre, with the turns before and after it along a half 
 - **Fade:** how much the ends fade.
 - **Flip:** hanging down or arching up (horizontal); bulging right or left (vertical).
 
+The grip, the round and hostile counters and (horizontal) the GM's buttons line up with the ends of the arc, on the side the arc opens towards, rather than the middle of its box.
+
 ## Everywhere
 
 **Token size**, **token shape** (circle, rounded square, square), **background** (dark, light, none) and its **opacity**, **highlight colour**, **ring colour**, and whether to show the **round**, the **hostiles left** and **initiative numbers** (GM only), **health bars**, **buttons** and **flames when a combatant dies**.
