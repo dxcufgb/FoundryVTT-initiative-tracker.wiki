@@ -6,7 +6,7 @@
 
 **No health bars.** Health comes from each token's **first bar**. If a token's first bar isn't its HP, the tracker shows whatever that bar is. Players only see the health the GM allows (**Health players can see**).
 
-**A combatant's turn was skipped.** With **Skip dead combatants' turns** on, dead combatants (defeated, Dead, or an NPC at 0 on its first bar) are skipped. Use **Go to Turn** (right-click the token) to give them their turn, or switch the setting off.
+**A combatant's turn was skipped.** With **Skip dead combatants' turns** on, dead combatants (defeated, Dead, or an NPC at 0 on its first bar) are skipped. An NPC that is only Unconscious, with HP left, is not skipped. Use **Go to Turn** (right-click the token) to give them their turn, or switch the setting off.
 
 **The turn-order numbers on tokens are missing.** **Turn order on tokens** must be on, the combat must have started, and the token must be on the scene you're viewing. In the first round, players only see hostile and neutral combatants' numbers once their turn has come up.
 
